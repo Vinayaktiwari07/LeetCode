@@ -1108,6 +1108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0210-course-schedule-ii) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0472-concatenated-words](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0472-concatenated-words) |
+| [0684-redundant-connection](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0733-flood-fill) |
 | [0802-find-eventual-safe-states](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0802-find-eventual-safe-states) |
@@ -1132,6 +1133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0210-course-schedule-ii) |
 | [0322-coin-change](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0322-coin-change) |
+| [0684-redundant-connection](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0733-flood-fill) |
 | [0802-find-eventual-safe-states](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0802-find-eventual-safe-states) |
@@ -1196,6 +1198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0133-clone-graph) |
 | [0207-course-schedule](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0210-course-schedule-ii) |
+| [0684-redundant-connection](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0684-redundant-connection) |
 | [0802-find-eventual-safe-states](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0802-find-eventual-safe-states) |
 | [1791-find-center-of-star-graph](https://github.com/Vinayaktiwari07/LeetCode/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Vinayaktiwari07/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
@@ -1444,6 +1447,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0200-number-of-islands) |
+| [0684-redundant-connection](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0695-max-area-of-island) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Vinayaktiwari07/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Topological Sort

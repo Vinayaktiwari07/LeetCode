@@ -956,6 +956,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0506-relative-ranks](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0506-relative-ranks) |
+| [0743-network-delay-time](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0743-network-delay-time) |
 | [0767-reorganize-string](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0767-reorganize-string) |
 | [0912-sort-an-array](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0973-k-closest-points-to-origin) |
@@ -1112,6 +1113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0684-redundant-connection](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0743-network-delay-time) |
 | [0802-find-eventual-safe-states](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0802-find-eventual-safe-states) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Vinayaktiwari07/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
@@ -1137,6 +1139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0684-redundant-connection](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0743-network-delay-time) |
 | [0802-find-eventual-safe-states](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0802-find-eventual-safe-states) |
 | [0994-rotting-oranges](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0994-rotting-oranges) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Vinayaktiwari07/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
@@ -1200,6 +1203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0210-course-schedule-ii) |
 | [0684-redundant-connection](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0684-redundant-connection) |
+| [0743-network-delay-time](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0743-network-delay-time) |
 | [0802-find-eventual-safe-states](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0802-find-eventual-safe-states) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Vinayaktiwari07/LeetCode/tree/master/1584-min-cost-to-connect-all-points) |
 | [1791-find-center-of-star-graph](https://github.com/Vinayaktiwari07/LeetCode/tree/master/1791-find-center-of-star-graph) |
@@ -1487,4 +1491,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/Vinayaktiwari07/LeetCode/tree/master/1584-min-cost-to-connect-all-points) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->

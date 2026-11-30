@@ -1110,6 +1110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0472-concatenated-words](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0472-concatenated-words) |
 | [0695-max-area-of-island](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0733-flood-fill) |
+| [0802-find-eventual-safe-states](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0802-find-eventual-safe-states) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Vinayaktiwari07/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
@@ -1133,6 +1134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0322-coin-change) |
 | [0695-max-area-of-island](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0733-flood-fill) |
+| [0802-find-eventual-safe-states](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0802-find-eventual-safe-states) |
 | [0994-rotting-oranges](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0994-rotting-oranges) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Vinayaktiwari07/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Combinatorics
@@ -1194,6 +1196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0133-clone-graph) |
 | [0207-course-schedule](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0210-course-schedule-ii) |
+| [0802-find-eventual-safe-states](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0802-find-eventual-safe-states) |
 | [1791-find-center-of-star-graph](https://github.com/Vinayaktiwari07/LeetCode/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Vinayaktiwari07/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Rolling Hash
@@ -1448,8 +1451,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0210-course-schedule-ii) |
+| [0802-find-eventual-safe-states](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0802-find-eventual-safe-states) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0207-course-schedule) |
+## Kosaraju's Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0802-find-eventual-safe-states) |
+## Tarjan's SCC Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/Vinayaktiwari07/LeetCode/tree/master/0802-find-eventual-safe-states) |
 <!---LeetCode Topics End-->

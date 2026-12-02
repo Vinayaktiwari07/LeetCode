@@ -1,0 +1,36 @@
+
+class Solution {
+public:
+    vector<TreeNode*> nodes;
+
+    void inorder(TreeNode* root) {
+        if (root == nullptr) {
+            return;
+        }
+
+        inorder(root->left);
+        nodes.push_back(root);
+        inorder(root->right);
+    }
+
+    TreeNode* buildTree(int left, int right) {
+        if (left > right) {
+            return nullptr;
+        }
+
+        int mid = left + (right - left) / 2;
+
+        TreeNode* root = nodes[mid];
+
+        root->left = buildTree(left, mid - 1);
+        root->right = buildTree(mid + 1, right);
+
+        return root;
+    }
+
+    TreeNode* balanceBST(TreeNode* root) {
+        inorder(root);
+
+        return buildTree(0, nodes.size() - 1);
+    }
+};

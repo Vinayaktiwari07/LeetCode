@@ -261,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/Vinayaktiwari07/LeetCode/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3861-minimum-capacity-box](https://github.com/Vinayaktiwari07/LeetCode/tree/master/3861-minimum-capacity-box) |
 | [3862-find-the-smallest-balanced-index](https://github.com/Vinayaktiwari07/LeetCode/tree/master/3862-find-the-smallest-balanced-index) |
+| [3895-count-digit-appearances](https://github.com/Vinayaktiwari07/LeetCode/tree/master/3895-count-digit-appearances) |
 | [3934-smallest-unique-subarray](https://github.com/Vinayaktiwari07/LeetCode/tree/master/3934-smallest-unique-subarray) |
 | [3974-maximum-total-sum-of-k-selected-elements](https://github.com/Vinayaktiwari07/LeetCode/tree/master/3974-maximum-total-sum-of-k-selected-elements) |
 ## String
@@ -856,6 +857,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/Vinayaktiwari07/LeetCode/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3783-mirror-distance-of-an-integer](https://github.com/Vinayaktiwari07/LeetCode/tree/master/3783-mirror-distance-of-an-integer) |
 | [3870-count-commas-in-range](https://github.com/Vinayaktiwari07/LeetCode/tree/master/3870-count-commas-in-range) |
+| [3895-count-digit-appearances](https://github.com/Vinayaktiwari07/LeetCode/tree/master/3895-count-digit-appearances) |
 ## Binary Search
 |  |
 | ------- |

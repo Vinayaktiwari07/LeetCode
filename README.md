@@ -263,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/Vinayaktiwari07/LeetCode/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3861-minimum-capacity-box](https://github.com/Vinayaktiwari07/LeetCode/tree/master/3861-minimum-capacity-box) |
 | [3862-find-the-smallest-balanced-index](https://github.com/Vinayaktiwari07/LeetCode/tree/master/3862-find-the-smallest-balanced-index) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Vinayaktiwari07/LeetCode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3895-count-digit-appearances](https://github.com/Vinayaktiwari07/LeetCode/tree/master/3895-count-digit-appearances) |
 | [3934-smallest-unique-subarray](https://github.com/Vinayaktiwari07/LeetCode/tree/master/3934-smallest-unique-subarray) |
 | [3974-maximum-total-sum-of-k-selected-elements](https://github.com/Vinayaktiwari07/LeetCode/tree/master/3974-maximum-total-sum-of-k-selected-elements) |
@@ -1157,6 +1158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3411-maximum-subarray-with-equal-products](https://github.com/Vinayaktiwari07/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Vinayaktiwari07/LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
 | [3827-count-monobit-integers](https://github.com/Vinayaktiwari07/LeetCode/tree/master/3827-count-monobit-integers) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Vinayaktiwari07/LeetCode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/Vinayaktiwari07/LeetCode/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Tree
 |  |

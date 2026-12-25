@@ -22,17 +22,17 @@ public:
             fast = fast->next;
         }
 
-        ListNode* temp = newLastNode->next;
+        // ListNode* temp = newLastNode->next;
 
         // just formed new list
         newLastNode->next = 0;
 
         // Deleting old list
-        while(temp){
-            ListNode* nxt = temp->next;
-            delete temp;
-            temp = nxt;
-        }
+        // while(temp){
+        //     ListNode* nxt = temp->next;
+        //     delete temp;
+        //     temp = nxt;
+        // }
 
         return head;
     }

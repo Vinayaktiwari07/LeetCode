@@ -1,25 +1,39 @@
 class Solution {
 public:
     ListNode* mergeNodes(ListNode* head) {
+        if(!head) return 0;
+
+        ListNode* slow = head;
+        ListNode* fast = head -> next;
+        ListNode* newLastNode = 0;
+
         int sum = 0;
-        ListNode* temp = head->next;
-        ListNode* newLL = new ListNode(0);
-        ListNode* ans = newLL;
 
-        while (temp != NULL) {
-            if (temp->val > 0) {
-                sum += temp->val;
-            }
-
-            if (temp->val == 0) {
-                newLL->next = new ListNode(sum);
-                newLL = newLL->next;
+        while(fast){
+            if(fast -> val != 0){
+                sum += fast->val;
+            }else{
+                // fast->val == 0
+                slow->val = sum;
+                newLastNode = slow;
+                slow = slow->next;
                 sum = 0;
             }
-
-            temp = temp->next;
+            fast = fast->next;
         }
 
-        return ans->next;
+        ListNode* temp = newLastNode->next;
+
+        // just formed new list
+        newLastNode->next = 0;
+
+        // Deleting old list
+        while(temp){
+            ListNode* nxt = temp->next;
+            delete temp;
+            temp = nxt;
+        }
+
+        return head;
     }
 };

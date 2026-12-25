@@ -11,47 +11,45 @@
 class Solution {
 public:
     vector<int> nodesBetweenCriticalPoints(ListNode* head) {
-        vector<int> arr;
-        long long count = 2;
+        vector<int> ans = {-1, -1}; // minDist, maxDist
+
         ListNode* prev = head;
+        if(!prev) return ans;
 
-        vector<int> ans = {-1, -1};
-        if(prev->next == NULL || prev->next->next == NULL){
-            return ans;
-        }
-        ListNode* curr = prev->next;
-        ListNode* nextNode = curr->next;
+        ListNode* curr = head->next;
+        if(!curr) return ans;
 
-        while(nextNode != NULL){
-            if(curr->val < prev->val && curr->val < nextNode->val){
-                arr.push_back(count);
+        ListNode* nxt = head->next->next;
+        if(!nxt) return ans;
+
+
+        int firstCP = -1;
+        int lastCP = -1;
+        int minDist = INT_MAX;
+        int i=1;
+        while(nxt){
+            bool isCP = ((curr->val > prev->val && curr->val > nxt->val) || (curr->val < prev->val && curr->val < nxt->val)) ? true : false;
+
+            if(isCP && firstCP == -1){
+                firstCP = i;
+                lastCP = i;
+            }else if(isCP){
+                minDist = min(minDist, i-lastCP);
+                lastCP = i;
             }
-            if(curr->val > prev->val && curr->val > nextNode->val){
-                arr.push_back(count);
-            }
-            prev = curr;
-            curr = nextNode;
-            nextNode = nextNode->next;
-            count++;
+            i++;
+            prev = prev->next;
+            curr = curr->next;
+            nxt = nxt->next;
         }
 
-        sort(arr.begin(), arr.end());
-        int n = arr.size();
-        if (n < 2) {
+        if(lastCP == firstCP){
+            // only 1 CP was found
             return ans;
+        }else{
+            ans[0] = minDist;
+            ans[1] = lastCP - firstCP;
         }
-        
-        long long maxNum = arr[n - 1] - arr[0];
-        long long minNum = INT_MAX;
-
-        for (int i = 1; i < n; i++) {
-            minNum = min(minNum, (long long)arr[i] - arr[i - 1]);
-        }
-        
-        
-        ans[0] = minNum;
-        ans[1] = maxNum;
-
         return ans;
     }
 };

@@ -1,33 +1,74 @@
 
 class Solution {
 public:
-    int largestRectangleArea(vector<int>& heights) {
-        int n = heights.size();
-        stack<int> st;
-        int maxArea = 0;
+    vector<int> prevSmallerElement(vector<int> & input){
+        stack<int> s;
+        s.push(-1);
+        vector<int> ans(input.size());
 
-        for (int i = 0; i <= n; i++) {
-            int currHeight = (i == n) ? 0 : heights[i];
+        // left to right -> prev smaller
+        for(int i=0; i<input.size(); i++){
+            int curr = input[i];
 
-            while (!st.empty() && heights[st.top()] > currHeight) {
-                int height = heights[st.top()];
-                st.pop();
-
-                int width;
-
-                if (st.empty()) {
-                    width = i;
-                } else {
-                    width = i - st.top() - 1;
-                }
-
-                int area = height * width;
-                maxArea = max(maxArea, area);
+            // aapka answer stack me
+            while(s.top() != -1 && input[s.top()] >= curr){
+                s.pop();
             }
 
-            st.push(i);
-        }
+            //chhota element mil chuka h -> ans store
+            ans[i] = s.top();
 
+            // push krdo curr element ko
+            s.push(i);
+        }
+        return ans;
+    }
+
+    vector<int> nextSmaller(vector<int> &input){
+        stack<int> s;
+        s.push(-1);
+
+        vector<int> ans(input.size());
+
+        for(int i=input.size()-1; i>=0; i--){
+            int curr = input[i];
+
+            // aapka answer stack me
+            while(s.top() != -1 && input[s.top()] >= curr){
+                s.pop();
+            }
+
+            // chhota element mil chuka hai -> ans store
+            ans[i] = s.top();
+
+            // push krdo curr element ko
+            s.push(i);
+        }
+        return ans;
+    }
+
+    int largestRectangleArea(vector<int>& heights) {
+        // step1: prevSmaller output
+        vector<int> prev = prevSmallerElement(heights);
+
+        // step2: nextSmaller call
+        vector<int> next = nextSmaller(heights);
+
+        int maxArea = 0;
+        int size = heights.size();
+
+        for(int i=0; i<heights.size(); i++){
+            int length = heights[i];
+
+            if(next[i] == -1){
+                next[i] = size;
+            }
+
+            int width = next[i] - prev[i] -1;
+
+            int area = length*width;
+            maxArea = max(maxArea, area);
+        }
         return maxArea;
     }
 };
